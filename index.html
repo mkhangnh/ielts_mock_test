@@ -2244,7 +2244,7 @@
        ========================================================================== */
     async function initApp() {
       document.getElementById("gas-code-block").textContent = GAS_SNIPPET;
-      const savedWebhook = localStorage.getItem("cd_ielts_webhook_url") || "";
+     const savedWebhook = localStorage.getItem("cd_ielts_webhook_url") || "https://script.google.com/macros/s/AKfycbwuPPd-dAhX6YZF9oN51ZJ-ePaQM1vn9FDZmTqs3D70lxVeVsuc9wsi-u1cjIn47kIY/exec";
       document.getElementById("input-webhook-url").value = savedWebhook;
 
       // Check URL parameter ?test=day01
@@ -3236,8 +3236,9 @@
         .replace(/>/g, "&gt;");
     }
 
-    async function sendToGoogleSheetsWebhook(res) {
-      const url = (localStorage.getItem("cd_ielts_webhook_url") || "").trim();
+async function sendToGoogleSheetsWebhook(res) {
+      const DEFAULT_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwuPPd-dAhX6YZF9oN51ZJ-ePaQM1vn9FDZmTqs3D70lxVeVsuc9wsi-u1cjIn47kIY/exec";
+      const url = (localStorage.getItem("cd_ielts_webhook_url") || DEFAULT_WEBHOOK_URL).trim();
       const bar = document.getElementById("webhook-status-bar");
       if (!url) {
         bar.classList.add("hidden");
@@ -3252,6 +3253,7 @@
       const payload = {
         submittedAt: res.submittedAt,
         testId: res.testId,
+        testType: state.testData.type === "general" ? "General" : "Academic",
         studentName: res.studentName,
         studentId: res.studentId,
         listeningRaw: `${res.listening.correctCount}/${res.listening.totalCount}`,
@@ -3261,14 +3263,28 @@
         writingT1Words: res.writing.task1Words,
         writingT2Words: res.writing.task2Words,
         writingT1: res.writing.task1,
-        writingT2: res.writing.task2
+        writingT2: res.writing.task2,
+        writingTask1Words: res.writing.task1Words,
+        writingTask2Words: res.writing.task2Words,
+        writingTask1: res.writing.task1,
+        writingTask2: res.writing.task2,
+        listening: {
+          correct: `${res.listening.correctCount}/${res.listening.totalCount}`,
+          band: res.listening.band.toFixed(1),
+          details: res.listening.rows
+        },
+        reading: {
+          correct: `${res.reading.correctCount}/${res.reading.totalCount}`,
+          band: res.reading.band.toFixed(1),
+          details: res.reading.rows
+        }
       };
 
       try {
         await fetch(url, {
           method: "POST",
           mode: "no-cors",
-          headers: { "Content-Type": "application/json" },
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
           body: JSON.stringify(payload)
         });
         bar.style.background = "var(--green-100)";
