@@ -20,7 +20,8 @@
             "type": "fill_blank",
             "title": "Questions 1–6",
             "instruction": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
-            "html": "<p><b>Oyster Bay Sailing Club Courses</b></p><table><tr><th>Name of course</th><th>What you learn</th><th>Cost</th><th>Other information</th></tr><tr><td><b>Taster day</b></td><td>introduction to sailing</td><td>£120 if booking one place</td><td>small groups (max {{q1}} people)</td></tr><tr><td><b>Level 1</b></td><td><ul><li>basic theory e.g. understanding the {{q2}} and tides</li><li>basic sailing skills including {{q3}} information</li></ul></td><td><ul><li>£200</li><li>{{q4}} available for club members</li><li>all inclusive (plus a {{q5}})</li></ul></td><td>a {{q6}} at the end of the course for all participants</td></tr></table>",
+            "topicTitle": "Oyster Bay Sailing Club Courses",
+            "html": "<table><tr><th>Name of course</th><th>What you learn</th><th>Cost</th><th>Other information</th></tr><tr><td><b>Taster day</b></td><td>introduction to sailing</td><td>£120 if booking one place</td><td>small groups (max {{q1}} people)</td></tr><tr><td><b>Level 1</b></td><td><ul><li>basic theory e.g. understanding the {{q2}} and tides</li><li>basic sailing skills including {{q3}} information</li></ul></td><td><ul><li>£200</li><li>{{q4}} available for club members</li><li>all inclusive (plus a {{q5}})</li></ul></td><td>a {{q6}} at the end of the course for all participants</td></tr></table>",
             "questions": [
               {
                 "id": 1,
@@ -58,7 +59,8 @@
             "type": "fill_blank",
             "title": "Questions 7–10",
             "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
-            "html": "<p><b>General information</b></p><ul><li>Participants must be able to swim.</li><li>Bring suitable clothing, a {{q7}} and toiletries (e.g. shampoo).</li><li>There is a {{q8}} at the club.</li><li>Online training {{q9}} are recommended.</li><li>{{q10}} are available for course participants.</li></ul>",
+            "topicTitle": "General information",
+            "html": "<ul><li>Participants must be able to swim.</li><li>Bring suitable clothing, a {{q7}} and toiletries (e.g. shampoo).</li><li>There is a {{q8}} at the club.</li><li>Online training {{q9}} are recommended.</li><li>{{q10}} are available for course participants.</li></ul>",
             "questions": [
               {
                 "id": 7,
@@ -91,8 +93,9 @@
         "groups": [
           {
             "type": "mcq_single",
-            "title": "Questions 11–16 — Working as a makeup trainee",
+            "title": "Questions 11–16",
             "instruction": "Choose the correct letter, A, B or C.",
+            "topicTitle": "Working as a makeup trainee",
             "questions": [
               {
                 "id": 11,
@@ -135,7 +138,7 @@
                   { "key": "B", "text": "very proud" },
                   { "key": "C", "text": "very disappointed" }
                 ],
-                "answers": ["C"],
+                "answers": ["A"],
                 "explanation": ""
               },
               {
@@ -175,7 +178,7 @@
               {
                 "id": 17,
                 "prompt": "Prepping an actor",
-                "answers": ["B"],
+                "answers": ["C"],
                 "explanation": ""
               },
               {
@@ -301,7 +304,8 @@
             "type": "fill_blank",
             "title": "Questions 31–40",
             "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
-            "html": "<p><b>Sources of rubber</b></p><p><b>Three resources which are essential for industrial civilisation</b></p><ul><li>{{q31}}</li><li>fossil fuels</li><li>rubber</li></ul><p><b>Natural rubber</b></p><ul><li>This mainly comes from the Pará rubber tree, now cultivated in South-East Asia.</li><li>The supply is limited because<ul><li>the growth of the tree is {{q32}}</li><li>production cannot easily be adjusted because of increasing or decreasing {{q33}}</li><li>the tree only grows near the {{q34}}</li><li>extracting the latex (rubber) is labour-intensive</li><li>it is very difficult to {{q35}} rubber after production.</li></ul></li><li>New threats include<ul><li>lack of genetic diversity, leading to danger of disease caused by a {{q36}}</li><li>a shift to the cultivation of palm oil</li><li>extreme {{q37}} events.</li></ul></li></ul><p><b>Synthetic rubber</b></p><ul><li>may be used for engine parts and cooking utensils</li><li>is less {{q38}} than natural rubber</li><li>is unsuitable for many purposes e.g. the tyres of aircraft.</li></ul><p><b>An alternative source of natural rubber</b></p><ul><li>A wild flower (a type of dandelion) has rubber in its {{q39}}</li><li>It can be grown in many locations and does not require good {{q40}}</li></ul>",
+            "topicTitle": "Sources of rubber",
+            "html": "<p><b>Three resources which are essential for industrial civilisation</b></p><ul><li>{{q31}}</li><li>fossil fuels</li><li>rubber</li></ul><p><b>Natural rubber</b></p><ul><li>This mainly comes from the Pará rubber tree, now cultivated in South-East Asia.</li><li>The supply is limited because<ul><li>the growth of the tree is {{q32}}</li><li>production cannot easily be adjusted because of increasing or decreasing {{q33}}</li><li>the tree only grows near the {{q34}}</li><li>extracting the latex (rubber) is labour-intensive</li><li>it is very difficult to {{q35}} rubber after production.</li></ul></li><li>New threats include<ul><li>lack of genetic diversity, leading to danger of disease caused by a {{q36}}</li><li>a shift to the cultivation of palm oil</li><li>extreme {{q37}} events.</li></ul></li></ul><p><b>Synthetic rubber</b></p><ul><li>may be used for engine parts and cooking utensils</li><li>is less {{q38}} than natural rubber</li><li>is unsuitable for many purposes e.g. the tyres of aircraft.</li></ul><p><b>An alternative source of natural rubber</b></p><ul><li>A wild flower (a type of dandelion) has rubber in its {{q39}}</li><li>It can be grown in many locations and does not require good {{q40}}</li></ul>",
             "questions": [
               {
                 "id": 31,
@@ -372,7 +376,8 @@
             "type": "fill_blank",
             "title": "Questions 1–7",
             "instruction": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 1–7 on your answer sheet.",
-            "html": "<p><b>Gwendoline and Margaret Davies</b></p><p><b>Family and early life</b></p><ul><li>their grandfather's wealth came from {{q1}} and transportation businesses</li><li>their upbringing gave them a sense of social responsibility</li><li>their {{q2}} was designed to give them an interest in activities such as collecting art</li><li>their governess took them on trips to art galleries</li><li>they took lengthy {{q3}} about the things they saw in art galleries</li></ul><p><b>The sisters as art collectors</b></p><ul><li>their {{q4}} showed they liked Old Master paintings, but they were expensive to buy</li><li>their early purchases were safe, popular paintings</li><li>the first Impressionist paintings they bought showed places in {{q5}}</li></ul><p><b>Impact of First World War</b></p><ul><li>they helped bring artists from Belgium to Wales</li><li>they worked in a {{q6}} for soldiers in France</li></ul><p><b>Opinions about the sisters as art collectors</b></p><ul><li>were not considered typical collectors – they lived in isolation in the countryside and did not have any {{q7}} who were artists</li></ul>",
+            "topicTitle": "Gwendoline and Margaret Davies",
+            "html": "<p><b>Family and early life</b></p><ul><li>their grandfather's wealth came from {{q1}} and transportation businesses</li><li>their upbringing gave them a sense of social responsibility</li><li>their {{q2}} was designed to give them an interest in activities such as collecting art</li><li>their governess took them on trips to art galleries</li><li>they took lengthy {{q3}} about the things they saw in art galleries</li></ul><p><b>The sisters as art collectors</b></p><ul><li>their {{q4}} showed they liked Old Master paintings, but they were expensive to buy</li><li>their early purchases were safe, popular paintings</li><li>the first Impressionist paintings they bought showed places in {{q5}}</li></ul><p><b>Impact of First World War</b></p><ul><li>they helped bring artists from Belgium to Wales</li><li>they worked in a {{q6}} for soldiers in France</li></ul><p><b>Opinions about the sisters as art collectors</b></p><ul><li>were not considered typical collectors – they lived in isolation in the countryside and did not have any {{q7}} who were artists</li></ul>",
             "questions": [
               {
                 "id": 1,
@@ -507,7 +512,8 @@
             "type": "fill_blank",
             "title": "Questions 18–21",
             "instruction": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer. Write your answers in boxes 18–21 on your answer sheet.",
-            "html": "<p><b>Flotation Tanks</b></p><p>According to Justin Feinstein, flotation tanks allow people to concentrate on their own {{q18}} which helps them relax and enables them to meditate.</p><p>Feinstein and his colleagues conducted an experiment in which 50 people, who were all suffering from stress and related issues, were given a {{q19}} to complete before and after using a flotation tank. Participants reported a reduction in their symptoms after an hour in the tank, together with signs of relaxation and improved general {{q20}}</p><p>In another experiment, the researchers had 48 people spend periods of 90 minutes either lying back in a chair or floating in a tank. Brain scans then revealed that those people who had been in a tank had decreased activity in parts of the brain associated with {{q21}}</p>",
+            "topicTitle": "Flotation Tanks",
+            "html": "<p>According to Justin Feinstein, flotation tanks allow people to concentrate on their own {{q18}} which helps them relax and enables them to meditate.</p><p>Feinstein and his colleagues conducted an experiment in which 50 people, who were all suffering from stress and related issues, were given a {{q19}} to complete before and after using a flotation tank. Participants reported a reduction in their symptoms after an hour in the tank, together with signs of relaxation and improved general {{q20}}</p><p>In another experiment, the researchers had 48 people spend periods of 90 minutes either lying back in a chair or floating in a tank. Brain scans then revealed that those people who had been in a tank had decreased activity in parts of the brain associated with {{q21}}</p>",
             "questions": [
               {
                 "id": 18,
@@ -642,7 +648,8 @@
             "type": "fill_blank",
             "title": "Questions 31–36",
             "instruction": "Complete the summary using the list of words, A–I, below. Write the correct letter, A–I, in boxes 31–36 on your answer sheet.",
-            "html": "<p><b>Sugar cultivation and production</b></p><p>The book <i>The World of Sugar</i> points out the similarities in the way that sugar was cultivated around the world. In the big industries in both Germany and the US, sugar farming depended on {{q31}} However, in other parts of the world such as South Asia and Latin America, {{q32}} continued.</p><p>Sugar production has also involved {{q33}} who were eager to protect their markets. In countries such as Cuba the sugar industry therefore had a major influence on {{q34}} To support the interests of sugar producers, {{q35}} were established. As a result of this, {{q36}} were penalised.</p><table><tr><td><b>A</b> national governments</td><td><b>B</b> agricultural developments</td><td><b>C</b> less wealthy nations</td></tr><tr><td><b>D</b> untrained workers</td><td><b>E</b> small-scale cultivation</td><td><b>F</b> outdated methods</td></tr><tr><td><b>G</b> financial controls</td><td><b>H</b> migrant workers</td><td><b>I</b> powerful individuals and businesses</td></tr></table>",
+            "topicTitle": "Sugar cultivation and production",
+            "html": "<p>The book <i>The World of Sugar</i> points out the similarities in the way that sugar was cultivated around the world. In the big industries in both Germany and the US, sugar farming depended on {{q31}} However, in other parts of the world such as South Asia and Latin America, {{q32}} continued.</p><p>Sugar production has also involved {{q33}} who were eager to protect their markets. In countries such as Cuba the sugar industry therefore had a major influence on {{q34}} To support the interests of sugar producers, {{q35}} were established. As a result of this, {{q36}} were penalised.</p><table><tr><td><b>A</b> national governments</td><td><b>B</b> agricultural developments</td><td><b>C</b> less wealthy nations</td></tr><tr><td><b>D</b> untrained workers</td><td><b>E</b> small-scale cultivation</td><td><b>F</b> outdated methods</td></tr><tr><td><b>G</b> financial controls</td><td><b>H</b> migrant workers</td><td><b>I</b> powerful individuals and businesses</td></tr></table>",
             "questions": [
               {
                 "id": 31,
