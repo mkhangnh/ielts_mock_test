@@ -3,7 +3,7 @@
   "title": "IELTS Academic Full Test — Test 1",
   "description": "Bài thi thử Full Test gồm Listening (40 câu), Reading (40 câu) và Writing (Task 1 & 2).",
   "type": "academic",
-  "lockAudio": false,
+  "lockAudio": true,
   "timers": {
     "listening": 30,
     "reading": 60,
