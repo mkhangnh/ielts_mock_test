@@ -1376,7 +1376,7 @@
           <div class="brand-sub">Hệ thống thi thử IELTS máy tính &amp; chấm điểm tự động</div>
         </div>
       </div>
-      <button class="btn btn-outline btn-sm" id="btn-open-teacher-modal" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.28);">
+      <button class="btn btn-outline btn-sm hidden" id="btn-open-teacher-modal" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.28);">
         ⚙ Quản lý đề (JSON) &amp; Cài đặt
       </button>
     </header>
@@ -1388,12 +1388,12 @@
             <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
               <span class="badge badge-navy" id="login-test-id-badge">Mã đề: day01</span>
               <span class="badge badge-blue" id="login-test-type-badge">Academic</span>
-              <span class="badge badge-green" id="login-source-badge">Dữ liệu mẫu tích hợp</span>
+              <span class="badge badge-green hidden" id="login-source-badge">Dữ liệu mẫu tích hợp</span>
             </div>
             <h1 id="login-test-title">IELTS Academic Full Test — Day 01 (Sample)</h1>
             <p id="login-test-desc">Đề mẫu chuẩn CD-IELTS tích hợp đầy đủ các dạng bài Listening, Reading và Writing.</p>
           </div>
-          <button class="btn btn-outline btn-sm" id="btn-quick-upload">📂 Nạp file JSON khác</button>
+          <button class="btn btn-outline btn-sm hidden" id="btn-quick-upload">📂 Nạp file JSON khác</button>
         </div>
 
         <!-- Auto-restore banner (hidden by default) -->
@@ -1416,12 +1416,12 @@
               <input type="text" id="input-student-name" class="form-control" placeholder="Ví dụ: Nguyễn Minh Anh" />
             </div>
             <div class="form-group">
-              <label for="input-student-id">Mã học viên / Số điện thoại / Email <span style="color:var(--red-600)">*</span></label>
-              <input type="text" id="input-student-id" class="form-control" placeholder="Ví dụ: HV2026-01 hoặc 0912345678" />
+              <label for="input-student-id">Tên khóa học <span style="color:var(--red-600)">*</span></label>
+              <input type="text" id="input-student-id" class="form-control" placeholder="Ví dụ: IR70 hay IS37" />
             </div>
             <div id="login-error" class="form-error hidden"></div>
 
-            <div class="toggle-row" style="margin-top:20px;">
+            <div class="toggle-row hidden" style="margin-top:20px;">
               <div>
                 <div style="font-size:13px;font-weight:700;color:var(--navy-800);">Chế độ phát Audio Listening</div>
                 <div style="font-size:12px;color:var(--slate-600);" id="audio-mode-desc">Chế độ luyện tập: Cho phép tua &amp; nghe lại tự do</div>
@@ -1777,7 +1777,7 @@
       title: "IELTS Academic Full Test — Day 01 (Sample)",
       description: "Đề mẫu chuẩn CD-IELTS tích hợp đầy đủ các dạng bài: Fill-in-the-blank, Map Labelling, MCQ Single/Multi, TFNG, YNNG, Matching và Writing Task 1 & 2.",
       type: "academic",
-      lockAudio: false,
+      lockAudio: true,
       timers: {
         listening: 30,
         reading: 60,
@@ -2346,7 +2346,8 @@
         const sid = document.getElementById("input-student-id").value.trim();
         const errEl = document.getElementById("login-error");
         if (!name || !sid) {
-          errEl.textContent = "Vui lòng nhập đầy đủ Họ và tên và Mã học viên / SĐT trước khi bắt đầu.";
+          errEl.textContent = "Vui lòng nhập đầy đủ Họ và tên và Tên khóa học trước khi bắt đầu.";
+```[cite: 2, 3]
           errEl.classList.remove("hidden");
           return;
         }
