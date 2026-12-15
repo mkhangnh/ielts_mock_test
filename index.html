@@ -792,6 +792,15 @@
       color: var(--slate-600);
       margin: 0;
     }
+    .q-group-topic,
+    .inline-content h3 {
+      text-align: center;
+      font-size: calc(18px * var(--exam-scale));
+      font-weight: 800;
+      color: var(--navy-900);
+      margin: 14px 0 16px;
+      line-height: 1.35;
+    }
 
     .q-item {
       padding: 10px 12px;
@@ -2763,6 +2772,7 @@
           <div class="q-group-title">${group.title}</div>
           <div class="q-group-instruction">${group.instruction || ""}</div>
         </div>
+        ${group.topicTitle ? `<div class="q-group-topic">${group.topicTitle}</div>` : ""}
       `;
 
       const body = document.createElement("div");
